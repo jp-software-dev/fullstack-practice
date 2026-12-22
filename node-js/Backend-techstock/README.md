@@ -1,32 +1,32 @@
-# TechStock API - Backend Services ⚙️
+# API de TechStock: servicios de backend ⚙️
 
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 
-This directory contains the RESTful API built to serve the TechStock inventory management system. It acts as the central data engine, processing CRUD operations and exposing endpoints exclusively for the frontend client.
+Esta carpeta contiene la API REST del sistema de inventario TechStock. Es el motor central de datos: procesa las operaciones CRUD y expone los puntos de acceso para el cliente frontend.
 
-## 🗂️ Architecture & Scope
+## 🗂️ Arquitectura y alcance
 
-The backend is structured using a standard MVC-inspired layered architecture to maintain separation of concerns:
+El backend usa una arquitectura por capas inspirada en MVC para separar responsabilidades:
 
-* **`src/routes/`**: Endpoint definitions and HTTP method mapping (GET, POST, PUT, DELETE).
-* **`src/controllers/`**: Core business logic, request validation, and response formatting.
-* **`src/models/`**: Data layer simulation (in-memory arrays) designed for seamless migration to a relational database like MySQL in the future.
+* **`src/routes/`**: Definición de rutas y métodos HTTP (GET, POST, PUT, DELETE).
+* **`src/controllers/`**: Lógica de negocio, validación de solicitudes y formato de respuestas.
+* **`src/models/`**: Capa de datos simulada (arreglos en memoria), pensada para migrar después a una base relacional como MySQL.
 
-## 💻 Tech Stack Highlights
+## 💻 Tecnologías destacadas
 
-* **Runtime:** Node.js
+* **Entorno de ejecución:** Node.js
 * **Framework:** Express.js
-* **Middlewares:** CORS (Cross-Origin Resource Sharing), Express JSON parser
-* **Architecture:** REST API
+* **Middlewares:** CORS (intercambio de recursos entre orígenes) y el analizador JSON de Express
+* **Arquitectura:** API REST
 
-## 🚀 Getting Started & Execution Rules
+## 🚀 Primeros pasos y reglas de ejecución
 
-This backend operates independently on port `4000`. 
+El backend funciona de forma independiente en el puerto `4000`. 
 
-1. **Initialize and install dependencies:**
+1. **Inicializa e instala las dependencias:**
    ```bash
    cd node-js/Backend-techstock
    npm init -y
-   npm install express cors
+   npm install express cors

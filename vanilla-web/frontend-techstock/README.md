@@ -1,33 +1,33 @@
 **`vanilla-web/frontend-techstock/README.md`**
 
 ```markdown
-# TechStock UI - Frontend Client 💻
+# Interfaz de TechStock: cliente frontend 💻
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-This directory contains the interactive user interface for the TechStock inventory system. Built entirely with Vanilla JavaScript, it demonstrates dynamic DOM manipulation and asynchronous data fetching without relying on heavy frontend frameworks.
+Esta carpeta contiene la interfaz interactiva del sistema de inventario TechStock. Está hecha por completo con JavaScript puro y muestra la manipulación dinámica del DOM y la carga asíncrona de datos sin frameworks pesados.
 
-## 🗂️ Architecture & Scope
+## 🗂️ Arquitectura y alcance
 
-The frontend is designed to be lightweight and directly consume the REST API:
+El frontend es ligero y consume directamente la API REST:
 
-* **`index.html`**: Semantic structure and responsive grid layouts using Bootstrap 5.
-* **`style.css`**: Custom UI refinements and visual overrides.
-* **`app.js`**: Client-side logic utilizing the native `Fetch API` to communicate with the Node.js backend and render data dynamically.
+* **`index.html`**: Estructura semántica y rejillas adaptables con Bootstrap 5.
+* **`style.css`**: Ajustes visuales propios.
+* **`app.js`**: Lógica del cliente que usa la `Fetch API` nativa para comunicarse con el backend en Node.js y mostrar los datos.
 
-## 💻 Tech Stack Highlights
+## 💻 Tecnologías destacadas
 
-* **Markup & Styling:** HTML5, CSS3, Bootstrap 5 (via CDN).
-* **Logic:** Vanilla JavaScript (ES6+), Async/Await, Fetch API.
+* **Estructura y estilos:** HTML5, CSS3, Bootstrap 5 (por CDN).
+* **Lógica:** JavaScript puro (ES6+), Async/Await, Fetch API.
 
-## 🚀 Getting Started & Execution Rules
+## 🚀 Primeros pasos y reglas de ejecución
 
-This client requires the **Backend-techstock** server to be actively running on `localhost:4000` to fetch inventory data.
+Este cliente necesita el servidor **Backend-techstock** activo en `localhost:4000` para obtener el inventario.
 
-1. **Ensure the backend is running** in a separate terminal.
-2. **Launch the interface:**
-   * Open `index.html` directly in your browser.
-   * *Professional execution:* Right-click `index.html` in VS Code and select **Open with Live Server** to enable hot-reloading during development.
+1. **Comprueba que el backend esté en ejecución** en otra terminal.
+2. **Abre la interfaz:**
+   * Abre `index.html` directamente en el navegador.
+   * *Forma recomendada:* clic derecho sobre `index.html` en VS Code y elige **Open with Live Server** para recargar automáticamente al programar.
