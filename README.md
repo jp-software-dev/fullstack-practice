@@ -1,4 +1,4 @@
-# Espacio de trabajo Full Stack 🌐
+# Full Stack Workspace 🌐
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
@@ -9,95 +9,95 @@
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
-Este repositorio es un espacio de trabajo dedicado al desarrollo de software Full Stack. Sirve como entorno centralizado y en varios lenguajes para probar arquitecturas, construir APIs, explorar frameworks y afianzar la mecánica de backend y frontend sin afectar proyectos en producción.
+This repository is a workspace dedicated to Full Stack software development. It works as a centralized, multi-language environment to test architectures, build APIs, explore frameworks and reinforce backend and frontend mechanics without affecting production projects.
 
-## 🗂️ Arquitectura y alcance del repositorio
+## 🗂️ Repository architecture and scope
 
-Para aislar los distintos entornos de ejecución y gestores de paquetes, el espacio está dividido por tecnología. Cada carpeta funciona como un entorno de aprendizaje independiente:
+To isolate the different runtime environments and package managers, the workspace is split by technology. Each folder works as an independent learning environment:
 
 * **🖼️ Frontend:**
-  * `vanilla-web/`: manipulación del DOM, HTML5, CSS3 y JavaScript puro.
-  * `react/`: arquitectura por componentes, hooks y manejo de estado.
-  * `angular/`: estructuras de frontend empresarial e integración con TypeScript.
-* **⚙️ Backend y APIs (JavaScript y TypeScript):**
-  * `node-js/`: servidores Express, APIs REST y scripts asíncronos basados en eventos.
-  * `nest-js/`: aplicaciones backend escalables con decoradores e inyección de dependencias.
-* **🐘 Arquitectura PHP:**
-  * `php/`: fundamentos de PHP, programación orientada a objetos y conexiones a base de datos (PDO).
-  * `laravel/`: arquitectura MVC, ORM (Eloquent) y rutas.
-* **☕ Orientación a objetos:**
-  * `java/`: fundamentos de POO con tipado fuerte y retos de algoritmos.
+  * `vanilla-web/`: DOM manipulation, HTML5, CSS3 and plain JavaScript.
+  * `react/`: component architecture, hooks and state management.
+  * `angular/`: enterprise frontend structures and TypeScript integration.
+* **⚙️ Backend and APIs (JavaScript and TypeScript):**
+  * `node-js/`: Express servers, REST APIs and event-driven asynchronous scripts.
+  * `nest-js/`: scalable backend applications with decorators and dependency injection.
+* **🐘 PHP architecture:**
+  * `php/`: PHP fundamentals, object-oriented programming and database connections (PDO).
+  * `laravel/`: MVC architecture, ORM (Eloquent) and routing.
+* **☕ Object orientation:**
+  * `java/`: OOP fundamentals with strong typing and algorithm challenges.
 
-## 💻 Tecnologías destacadas
+## 💻 Featured technologies
 
 * **Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Angular, Bootstrap, Tailwind CSS.
 * **Backend:** Node.js, NestJS, PHP, Laravel, Java, Flask.
-* **Bases de datos:** MySQL, SQLite.
-* **Control de versiones y herramientas:** Git, GitHub, npm, Composer.
+* **Databases:** MySQL, SQLite.
+* **Version control and tools:** Git, GitHub, npm, Composer.
 
-## 🚀 Primeros pasos y reglas de ejecución
+## 🚀 Getting started and execution rules
 
-Como el repositorio contiene varios entornos aislados, **las dependencias no se administran en la raíz**.
+Since the repository contains several isolated environments, **dependencies are not managed at the root**.
 
-1. **Clona el repositorio:**
+1. **Clone the repository:**
    ```bash
    git clone https://github.com/jp-software-dev/fullstack-practice.git
    ```
 
-2. **Entra al entorno que quieras ejecutar** e instala ahí sus dependencias (no en la raíz):
+2. **Enter the environment you want to run** and install its dependencies there (not at the root):
 
-   | Entorno | Cómo ejecutarlo |
+   | Environment | How to run it |
    | --- | --- |
-   | `node-js/Backend-techstock/` | `npm install` → `npm start` (API en `http://localhost:4000/api/items`) |
-   | `node-js/exercises-node.js/` | `node server.js` (servidor `http` simple en el puerto 3000) |
-   | `vanilla-web/frontend-techstock/` | Inicia primero el backend de TechStock y abre `index.html` en el navegador |
+   | `node-js/Backend-techstock/` | `npm install` → `npm start` (API at `http://localhost:4000/api/items`) |
+   | `node-js/exercises-node.js/` | `node server.js` (simple `http` server on port 3000) |
+   | `vanilla-web/frontend-techstock/` | Start the TechStock backend first and open `index.html` in the browser |
    | `typescript/` | `npx tsc <file>.ts` → `node <file>.js` |
-   | `nest-js/` | `npm install`, luego compila y ejecuta el ejercicio con `npx tsc` / `node` |
+   | `nest-js/` | `npm install`, then compile and run the exercise with `npx tsc` / `node` |
    | `php/exercises-php/` | `php HolaMundo.php` |
-   | `laravel/basic-api/` | Copia el controlador y las rutas a un proyecto Laravel (`composer create-project laravel/laravel`) y ejecuta `php artisan serve` |
-   | `Java/` | Dentro de `Java/`: `javac Suma/SumCalculator.java` → `java Suma.SumCalculator`. Dentro de `Java/SecurityAnalyzer/`: `javac SecurityAnalyzer.java` → `java SecurityAnalyzer` |
-   | `react/`, `Angular/` | Copia los componentes a un proyecto creado con Vite (`npm create vite@latest`) o con Angular CLI (`ng new`) |
+   | `laravel/basic-api/` | Copy the controller and routes into a Laravel project (`composer create-project laravel/laravel`) and run `php artisan serve` |
+   | `Java/` | Inside `Java/`: `javac Suma/SumCalculator.java` → `java Suma.SumCalculator`. Inside `Java/SecurityAnalyzer/`: `javac SecurityAnalyzer.java` → `java SecurityAnalyzer` |
+   | `react/`, `Angular/` | Copy the components into a project created with Vite (`npm create vite@latest`) or with the Angular CLI (`ng new`) |
 
-## 📚 Cómo aprender con este repositorio
+## 📚 How to learn with this repository
 
-En este espacio aplico y programo lo que aprendo en mis cursos Full Stack. Cada vez que estudio una tecnología o un tema nuevo, la práctica queda aquí, así que el repositorio crece junto con mi aprendizaje.
+In this workspace I apply and code what I learn in my Full Stack courses. Every time I study a new technology or topic, the practice ends up here, so the repository grows together with my learning.
 
-Lo comparto para que cualquiera lo use como guía. Cada carpeta es pequeña y se centra en una tecnología, para estudiar una capa a la vez y después ver cómo se conectan.
+I share it so anyone can use it as a guide. Each folder is small and focused on one technology, so you can study one layer at a time and then see how they connect.
 
-> Los comentarios, nombres de variables y mensajes están en su mayoría en **español**.
+> Comments, variable names and messages are mostly in **Spanish**.
 
-### 🧭 Ruta sugerida
+### 🧭 Suggested path
 
-| Paso | Carpeta | Qué aprenderás |
+| Step | Folder | What you will learn |
 | --- | --- | --- |
-| 1 | `vanilla-web/` | Cómo una página habla con una API usando HTML, CSS y JavaScript puros: DOM, formularios y `fetch` con GET, POST, PUT y DELETE. |
-| 2 | `typescript/` | Tipado estático y resolución de problemas: calculadoras básicas y ejercicios clásicos de algoritmos (Two Sum, Valid Anagram, Group Anagrams, Contains Duplicate, factorial) con `Map` y `Set`. |
-| 3 | `node-js/` | Fundamentos de backend: primero un servidor `http` simple y luego una API REST con Express organizada en rutas, controladores y modelos. |
-| 4 | `react/` | Componentes y estado con hooks (`useState`) mediante un gestor de tareas. |
-| 5 | `Angular/` | Servicios, `HttpClient`, modelos y Signals conectados a la misma API de TechStock. |
-| 6 | `nest-js/` | Decoradores, módulos, controladores e inyección de dependencias. |
-| 7 | `php/` → `laravel/` | De funciones en PHP puro a un controlador REST de Laravel con respuestas tipadas y validación. |
-| 8 | `Java/` | POO con tipado fuerte y estructuras de datos, incluido un analizador basado en `HashMap` que marca IP sospechosas tras varios accesos fallidos. |
+| 1 | `vanilla-web/` | How a page talks to an API using plain HTML, CSS and JavaScript: DOM, forms and `fetch` with GET, POST, PUT and DELETE. |
+| 2 | `typescript/` | Static typing and problem solving: basic calculators and classic algorithm exercises (Two Sum, Valid Anagram, Group Anagrams, Contains Duplicate, factorial) with `Map` and `Set`. |
+| 3 | `node-js/` | Backend fundamentals: first a simple `http` server and then a REST API with Express organized into routes, controllers and models. |
+| 4 | `react/` | Components and state with hooks (`useState`) through a task manager. |
+| 5 | `Angular/` | Services, `HttpClient`, models and Signals connected to the same TechStock API. |
+| 6 | `nest-js/` | Decorators, modules, controllers and dependency injection. |
+| 7 | `php/` → `laravel/` | From plain PHP functions to a Laravel REST controller with typed responses and validation. |
+| 8 | `Java/` | OOP with strong typing and data structures, including a `HashMap`-based analyzer that flags suspicious IPs after several failed logins. |
 
-### 🔗 Miniproyecto: TechStock
+### 🔗 Mini project: TechStock
 
-Varias carpetas construyen partes de la misma pequeña app de inventario, para ver un proyecto full stack funcionando de principio a fin:
+Several folders build parts of the same small inventory app, to see a full stack project working from start to finish:
 
-* **Backend:** `node-js/Backend-techstock/`, una API REST con Express y CRUD completo en `/api/items`.
-* **Frontend (JavaScript puro):** `vanilla-web/frontend-techstock/` consume esa API con `fetch`.
-* **Frontend (Angular):** `Angular/conexion-techstock/` consume la misma API con `HttpClient`.
+* **Backend:** `node-js/Backend-techstock/`, a REST API with Express and full CRUD at `/api/items`.
+* **Frontend (plain JavaScript):** `vanilla-web/frontend-techstock/` consumes that API with `fetch`.
+* **Frontend (Angular):** `Angular/conexion-techstock/` consumes the same API with `HttpClient`.
 
-Ejecuta el backend, conecta cualquiera de los dos frontends y observa los mismos datos en ambos.
+Run the backend, connect either frontend and watch the same data in both.
 
-### 💡 Consejos para aprovecharlo
+### 💡 Tips to get the most out of it
 
-1. **Aprende una capa a la vez.** Domina el frontend, luego el backend y después conéctalos.
-2. **Ejecútalo y luego rómpelo.** Cambia una ruta, un campo o un código de estado y observa qué falla y por qué.
-3. **Reconstrúyelo con otra tecnología.** Reescribe la API de TechStock en NestJS o Laravel, o su frontend en React. Es la mejor forma de comparar.
-4. **Lee los README de las carpetas.** Algunos proyectos, como TechStock, tienen su propia documentación.
-5. **Acompaña tu propio curso.** Usa estas carpetas como referencia mientras estudias y agrega tu versión de cada ejercicio.
-6. **Lleva tus propias notas** sobre lo que cada tecnología hace mejor que las demás.
+1. **Learn one layer at a time.** Master the frontend, then the backend, and then connect them.
+2. **Run it, then break it.** Change a route, a field or a status code and watch what fails and why.
+3. **Rebuild it with another technology.** Rewrite the TechStock API in NestJS or Laravel, or its frontend in React. It is the best way to compare.
+4. **Read the folder READMEs.** Some projects, such as TechStock, have their own documentation.
+5. **Follow along with your own course.** Use these folders as a reference while you study and add your own version of each exercise.
+6. **Keep your own notes** about what each technology does better than the others.
 
-### 🤝 Comentarios
+### 🤝 Feedback
 
-¿Encontraste un error o tienes una idea para otro ejercicio? Abre un *issue* o un pull request. Las sugerencias son bienvenidas.
+Found a bug or have an idea for another exercise? Open an *issue* or a pull request. Suggestions are welcome.
