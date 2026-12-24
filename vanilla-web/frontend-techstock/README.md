@@ -1,6 +1,3 @@
-**`vanilla-web/frontend-techstock/README.md`**
-
-```markdown
 # Interfaz de TechStock: cliente frontend 💻
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
@@ -30,4 +27,4 @@ Este cliente necesita el servidor **Backend-techstock** activo en `localhost:400
 1. **Comprueba que el backend esté en ejecución** en otra terminal.
 2. **Abre la interfaz:**
    * Abre `index.html` directamente en el navegador.
-   * *Forma recomendada:* clic derecho sobre `index.html` en VS Code y elige **Open with Live Server** para recargar automáticamente al programar.
+   * *Forma recomendada:* clic derecho sobre `index.html` en VS Code y elige **Open with Live Server** para recargar automáticamente al guardar cambios.
