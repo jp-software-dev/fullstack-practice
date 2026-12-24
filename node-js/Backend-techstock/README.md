@@ -25,8 +25,25 @@ El backend usa una arquitectura por capas inspirada en MVC para separar responsa
 
 El backend funciona de forma independiente en el puerto `4000`. 
 
-1. **Inicializa e instala las dependencias:**
+1. **Instala las dependencias:**
    ```bash
    cd node-js/Backend-techstock
-   npm init -y
-   npm install express cors
+   npm install
+   ```
+
+2. **Inicia el servidor:**
+   ```bash
+   npm start
+   ```
+   La API queda disponible en `http://localhost:4000/api/items`.
+
+### Endpoints
+
+| Método | Ruta | Qué hace |
+| --- | --- | --- |
+| GET | `/api/items` | Lista los productos |
+| POST | `/api/items` | Crea un producto |
+| PUT | `/api/items/:id` | Actualiza un producto |
+| DELETE | `/api/items/:id` | Elimina un producto |
+
+> Los datos viven en memoria: se reinician cada vez que apagas el servidor.
